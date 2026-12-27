@@ -1,0 +1,12 @@
+:root { --bg:#20232b; --ink:#f7f7f2; --btn:#f7f7f2; --btnink:#20232b; --field:#fff; --line:#f7f7f2; --hot:#ff8fa3; --bad:#ff8fa3; --head:Gluten,cursive; --body:Mukta,sans-serif; --w:780px; --r:999px; }
+* { box-sizing:border-box; margin:0; } [hidden] { display:none !important; }
+body { min-height:100dvh; background:var(--bg); color:var(--ink); font:400 18px/1.45 var(--body); -webkit-tap-highlight-color:transparent; }
+main { max-width:var(--w,680px); margin:auto; padding:22px 18px 60px; display:grid; gap:20px; }
+h1,h2,h3 { font-family:var(--head); line-height:1.08; text-wrap:balance; } h1 { font-size:clamp(38px,9vw,64px); } h2 { font-size:27px; }
+button,input,select,textarea { font:inherit; color:inherit; } button { cursor:pointer; border:0; padding:13px 18px; background:var(--btn); color:var(--btnink); font-weight:600; border-radius:var(--r,0); touch-action:manipulation; } button:hover:not(:disabled) { filter:brightness(1.07); } button:active:not(:disabled) { transform:translateY(2px); } button:disabled { opacity:.5; cursor:default; }
+.plain { background:none; color:inherit; text-decoration:underline; padding:8px 0; font-weight:400; }
+input,select,textarea { width:100%; padding:12px 13px; background:var(--field); border:2px solid var(--line); border-radius:var(--r,0); font-size:17px; } label { display:grid; gap:5px; font-size:16px; } form { display:grid; gap:14px; }
+:focus-visible { outline:3px solid var(--hot); outline-offset:2px; } .err { color:var(--bad); min-height:1.4em; } .row { display:flex; flex-wrap:wrap; gap:12px; align-items:center; } canvas { display:block; width:100%; } ul { list-style:none; padding:0; }
+@media (prefers-reduced-motion:reduce) { * { animation:none !important; transition:none !important; } }
+
+#hud { display:flex; flex-wrap:wrap; gap:2px 24px; justify-content:space-between; font-size:19px; font-weight:600; } #hud b { font:400 25px/1.2 var(--head); } #say { font-size:19px; font-weight:600; min-height:29px; } main { gap:11px; padding-top:12px; } h1 { font-weight:400; } #list { display:grid; gap:8px; } #list button { text-align:left; display:flex; justify-content:space-between; gap:12px; } #list button:disabled { opacity:.45; } h1 { font-weight:700; font-size:clamp(64px,16vw,150px); line-height:.9; margin:0; } #hud b { font-family:Mukta; } #cv { width:min(100%,70dvh); margin:0 auto; background:#2b2f3a; border-radius:22px; touch-action:none; cursor:grab; } #say { margin:0; min-height:54px; }
